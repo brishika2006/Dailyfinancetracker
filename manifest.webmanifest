@@ -1,0 +1,10 @@
+{
+  "name": "Daily Finance Tracker",
+  "short_name": "Finance Tracker",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f3f6fb",
+  "theme_color": "#173b68",
+  "description": "Private offline daily income and expense tracker",
+  "icons": []
+}
